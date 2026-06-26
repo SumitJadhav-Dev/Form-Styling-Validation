@@ -1,0 +1,95 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f9f9f9;
+}
+
+h1{
+    color: #bf2c34;
+}
+
+/* ==== container === */
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url("image/bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 500px;
+    padding: 1.7rem 2em;
+    border-radius: 20px;
+}
+
+/* ==== Form === */
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 19px;
+    padding: 1rem 1.4em;
+    border: 2.3px solid black;
+    border-radius: 10px;
+    width: 80%;
+    background: transparent;
+    backdrop-filter: blur(20px);
+
+
+}
+
+/* ==== Label ==== */
+label{
+    margin-bottom: 0.3em;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+/* ==== Input === */
+input{
+    margin-bottom: 1rem;
+    width: 100%;
+    padding: 9px 10px;
+    outline: none;
+    border: none;
+    border-radius: 6px;
+    /* transition: 0.3s ease-in-out; */
+}
+
+input::placeholder{
+    color: rgb(128, 128, 128);
+    font-size: 15px;
+}
+
+input:hover{
+    border: 1.8px solid black;
+    cursor: pointer;
+}
+
+/* ==== Button ==== */
+#btn-submit{
+    padding: 6px 10px;
+    font-size: 17px;
+    font-weight: 550;
+    background: #fa003f;
+    color: #fff;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease-in;
+}
+
+#btn-submit:hover{
+    background: navy;
+    color: #fff;
+}

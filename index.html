@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6 : Form Styling and Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Task 6 : Form Styling and Validation</h1>
+
+        <form onsubmit="return data()">
+            <label for="Name">UserName</label>
+            <input id="Name" name="Name" type="text" placeholder="Enter Name" required>
+
+            <label for="Contact">Contact</label>
+            <input id="Contact" name="Contact" type="number" placeholder="Enter Contact" required>
+
+            <label for="Password">Password</label>
+            <input id="Password" name="Password" type="password" placeholder="Enter Password" required>
+
+            <label for="c-password">Confirm Password</label>
+            <input id="c-password" name="c-password" type="password" placeholder="Confirm Password" required>
+
+            <button id="btn-submit" type="submit">Submit</button>
+          </form>
+    </div>
+
+<script src="Script.js"></script>
+</body>
+</html>
